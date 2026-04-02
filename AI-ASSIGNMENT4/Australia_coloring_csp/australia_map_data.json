@@ -1,0 +1,14 @@
+{
+  "states": ["WA", "NT", "SA", "Q", "NSW", "V", "T"],
+  "neighbors": {
+    "WA":  ["NT", "SA"],
+    "NT":  ["WA", "SA", "Q"],
+    "SA":  ["WA", "NT", "Q", "NSW", "V"],
+    "Q":   ["NT", "SA", "NSW"],
+    "NSW": ["SA", "Q", "V"],
+    "V":   ["SA", "NSW"],
+    "T":   []
+  },
+  "colors": ["Red", "Green", "Blue", "Yellow"],
+  "description": "Seven principal states and territories of Australia. Tasmania (T) has no land borders."
+}
